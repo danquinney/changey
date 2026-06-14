@@ -1,8 +1,8 @@
 PATH
   remote: ..
   specs:
-    changey (1.1.0)
-      activerecord (>= 4.2, < 8)
+    changey (1.2.0)
+      activerecord (>= 4.2, < 9)
 
 GEM
   remote: https://rubygems.org/
