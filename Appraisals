@@ -12,3 +12,7 @@ end
 appraise 'ar7' do
   gem 'activerecord', '~> 7.2'
 end
+
+appraise 'ar8' do
+  gem 'activerecord', '~> 8.0'
+end
